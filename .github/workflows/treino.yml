@@ -43,6 +43,11 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nenhuma alteração para publicar."
           else
-            git commit -m "Atualiza IA com partidas humanas validadas"
+            if git diff --cached --quiet -- docs/modelo.json; then
+              MENSAGEM="Registra validação semanal (modelo mantido)"
+            else
+              MENSAGEM="Atualiza IA com partidas humanas validadas"
+            fi
+            git commit -m "$MENSAGEM"
             git push
           fi
