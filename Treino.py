@@ -427,7 +427,7 @@ def carregar_partidas():
 
 
 def prever_json(modelo, X):
-    """Executa a inferência do modelo JSON atual, igual ao motor JS."""
+    
     classes = modelo["classes"]
     k = len(classes)
     previsoes = []
