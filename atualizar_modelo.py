@@ -264,7 +264,7 @@ CLASSES = ["Direita", "Esquerda", "Frente"]
 
 
 def contar_dados_humanos():
-    """Conta exclusivamente CSVs com o prefixo da exportação humana."""
+   
     arquivos = sorted(PASTA_DADOS.glob("dados_web_*.csv"))
     registros = 0
 
